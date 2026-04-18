@@ -72,21 +72,21 @@
     --dark-gray: #222;
   }
 
-  /* ---------- GLOBAL STYLES ---------- */
+/* ---------- GLOBAL STYLES ---------- */
   * {
     box-sizing: border-box;
     line-height: 1.35;
   }
 
 /* ----- CHECK FOR USER DARK MODE PREFERENCE ----- */
-/* --------------- BEGIN USER PREFERS DARK COLOR SCHEME QUERY --------------- */
+  /* --------------- BEGIN USER PREFERS DARK COLOR SCHEME QUERY --------------- */
   @media (prefers-color-scheme: dark) {
     /* CHANGE THE BODY'S BACKGROUND COLOR TO THE DARK GRAY IF THE USER PREFERS DARK MODE */
     body {
       background-color: var(--dark-gray);
     }
   }
-/* --------------- END USER PREFERS DARK COLOR SCHEME QUERY --------------- */
+  /* --------------- END USER PREFERS DARK COLOR SCHEME QUERY --------------- */
 
 /* ----- HEADINGS ----- */
   h1, h2, h3, h4 {
@@ -112,7 +112,7 @@
   }
 
 /* ----- ANIMATED ICON ----- */
-/* Icon and animation code from https://typogram.github.io/Anicons/ */
+  /* Icon and animation code from https://typogram.github.io/Anicons/ */
   .icon {
     font-family: "Anicons Regular";
     font-size: 2em;
@@ -138,14 +138,14 @@
 }
 
 /* ----- HANDLE PREFERS REDUCED MOTION FOR THE ICON ANIMATIONS ----- */
-/* --------------- BEGIN USER PREFERS REDUCED MOTION QUERY --------------- */
+  /* --------------- BEGIN USER PREFERS REDUCED MOTION QUERY --------------- */
   @-webkit-keyframes icon-animation  {
     0%  { font-variation-settings: "TIME" 1; }
   }
   @keyframes icon-animation  {
     0%  { font-variation-settings: "TIME" 1; }
   }
-/* --------------- END USER PREFERS REDUCED MOTION QUERY --------------- */
+  /* --------------- END USER PREFERS REDUCED MOTION QUERY --------------- */
 
 /* ----- TEXT ----- */
   p, small {
@@ -170,7 +170,7 @@
     max-width: 1795px;
   }
 
-  /* ----- CONTAINERS ----- */
+/* ----- CONTAINERS ----- */
   section {
     margin: 1em 0;
     padding: 1em;
@@ -194,8 +194,8 @@
   }
 
 /* ---------- SMALL SCREEN STYLES ---------- */
-/* --------------- BEGIN SMALL SCREEN SIZES --------------- */
-/* I wasn't provided any specific breakpoint measurements so I'm just going with standard ones */
+  /* --------------- BEGIN SMALL SCREEN SIZES --------------- */
+  /* I wasn't provided any specific breakpoint measurements so I'm just going with standard ones */
   @media screen and (min-width: 600px) {
     header, footer {
       background-color: var(--lime-green);
@@ -224,10 +224,10 @@
       max-width: 200px;
     }
   }
-/* --------------- END SMALL SCREEN SIZES --------------- */
+  /* --------------- END SMALL SCREEN SIZES --------------- */
 
 /* ---------- MEDIUM SCREEN STYLES ---------- */
-/* --------------- BEGIN MEDIUM SCREEN SIZES --------------- */
+  /* --------------- BEGIN MEDIUM SCREEN SIZES --------------- */
   @media screen and (min-width: 768px) {
     header, footer {
       background-color: var(--black);
@@ -256,10 +256,10 @@
       grid-row: 3/5;
     }
   }
-/* --------------- END MEDIUM SCREEN SIZES --------------- */
+  /* --------------- END MEDIUM SCREEN SIZES --------------- */
 
 /* ---------- LARGE SCREEN STYLES ---------- */
-/* --------------- BEGIN LARGE SCREEN SIZES --------------- */
+  /* --------------- BEGIN LARGE SCREEN SIZES --------------- */
   @media screen and (min-width: 992px) {
     header, footer {
       background-color: var(--lime-green);
@@ -294,14 +294,18 @@
       grid-row: 3/4;
     }
   }
-/* --------------- END LARGE SCREEN SIZES --------------- */
+  /* --------------- END LARGE SCREEN SIZES --------------- */
 
 /* ---------- ADJUSTING RESPONSIVE IMAGE SIZE ---------- */
 /* --------------- BEGIN RESPONSIVE IMAGE ADJUST SIZES --------------- */
-    /* img {
+  /* I'm not 100% sure what this one is supposed to apply to since there are no instructions and it is separate from the screen sizes */
+  /* I am making the 300x300 images (available at 1380px) display as 300x300 instead of 200x200, but this could be wrong */
+  @media screen and (min-width: 1380px) {
+    img {
       width: 300px;
       max-width: 300px;
-    } */
+    }
+  }
 /* --------------- END RESPONSIVE IMAGE ADJUST SIZES --------------- */
 
 /* ---------- EXTRA LARGE SCREEN STYLES ---------- */
